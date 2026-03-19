@@ -56,14 +56,14 @@ You can install Postman via this website: https://www.postman.com/downloads/
     -   [V] Commit: `Implement add function in Subscriber repository.`
     -   [V] Commit: `Implement list_all function in Subscriber repository.`
     -   [V] Commit: `Implement delete function in Subscriber repository.`
-    -   [ ] Write answers of your learning module's "Reflection Publisher-1" questions in this README.
+    -   [V] Write answers of your learning module's "Reflection Publisher-1" questions in this README.
 -   **STAGE 2: Implement services and controllers**
-    -   [ ] Commit: `Create Notification service struct skeleton.`
-    -   [ ] Commit: `Implement subscribe function in Notification service.`
-    -   [ ] Commit: `Implement subscribe function in Notification controller.`
-    -   [ ] Commit: `Implement unsubscribe function in Notification service.`
-    -   [ ] Commit: `Implement unsubscribe function in Notification controller.`
-    -   [ ] Write answers of your learning module's "Reflection Publisher-2" questions in this README.
+    -   [V] Commit: `Create Notification service struct skeleton.`
+    -   [V] Commit: `Implement subscribe function in Notification service.`
+    -   [V] Commit: `Implement subscribe function in Notification controller.`
+    -   [V] Commit: `Implement unsubscribe function in Notification service.`
+    -   [V] Commit: `Implement unsubscribe function in Notification controller.`
+    -   [V] Write answers of your learning module's "Reflection Publisher-2" questions in this README.
 -   **STAGE 3: Implement notification mechanism**
     -   [ ] Commit: `Implement update method in Subscriber model to send notification HTTP requests.`
     -   [ ] Commit: `Implement notify function in Notification service to notify each Subscriber.`
@@ -82,5 +82,11 @@ This is the place for you to write reflections:
 3. DashMap is fundementally thread safe
 
 #### Reflection Publisher-2
+1. controller is to control the url stuff that's connected to front end
+service is for the functions to control the model
+repository is for data especially connection to the database
+this is all because of the single responsibility principle
+2. Without service and Repo, Model will be too full and bloated filled with complex bidirectional shenanigans and it'll be hard to add features and to debug
+3. Postman is a widely used API platform for building, testing, documenting, and sharing APIs. It is good to automate testing and simplify development. Based on what I'm reading, I'm eager to use it because I can see raw JSON responses and can check API endpoints without doing frontend
 
 #### Reflection Publisher-3
